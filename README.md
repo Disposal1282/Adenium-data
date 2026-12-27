@@ -19,7 +19,7 @@ cp -r DataFiles Icons Maps /path/to/Adenium/data/
 
 | Folder / file | Content | Where it comes from |
 |---|---|---|
-| `DataFiles/*.ini` | item, skill, NPC, recipe, augment, system-message and string tables; instance and server names | `SysString.ini` was decoded from the client's `sysstring-e.dat`; the origin of the others is not documented in detail, and the item and skill stat columns come from a game server's data (not in the client) |
+| `DataFiles/*.ini` | item, skill, NPC, recipe, augment, system-message and string tables; the template ids of the pets and summons (`Summons.ini`); instance and server names | `SysString.ini` was decoded from the client's `sysstring-e.dat`; the origin of the others is not documented in detail, and the item and skill stat columns come from a game server's data (not in the client) |
 | `DataFiles/maps.txt` | which map picture covers which world block and height range | origin not documented |
 | `Icons/*.png` (7,364) | 32x32 item, skill and action icons | taken from the client's `Icon.utx`; five (`0`, `action_pledge_invite`, `action_pledge_leave`, `action_pledgeacademy_invite`, `$$$_mailbox`) are the program's own action icons whose origin is not documented |
 | `Icons/aliases.txt` | 312 `name=target` lines: icon names a server uses for its own copy of a client icon (`00_vesper noble breastplate` is `armor_t94_u_i01`) | pixel comparison against the client's icons, checked by eye |
